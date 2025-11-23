@@ -1,0 +1,113 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0": {
+      "HRManagement.BLL/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "dependencies": {
+          "HRManagement.DAL": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/HRManagement.BLL.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/HRManagement.BLL.dll": {}
+        }
+      },
+      "HRManagement.DAL/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/HRManagement.DAL.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/HRManagement.DAL.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HRManagement.BLL/1.0.0": {
+      "type": "project",
+      "path": "../HRManagement.BLL/HRManagement.BLL.csproj",
+      "msbuildProject": "../HRManagement.BLL/HRManagement.BLL.csproj"
+    },
+    "HRManagement.DAL/1.0.0": {
+      "type": "project",
+      "path": "../HRManagement.DAL/HRManagement.DAL.csproj",
+      "msbuildProject": "../HRManagement.DAL/HRManagement.DAL.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0": [
+      "HRManagement.BLL >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\Slava\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\Slava\\Desktop\\Kursova\\HRManagement.PL\\HRManagement.PL.csproj",
+      "projectName": "HRManagement.PL",
+      "projectPath": "C:\\Users\\Slava\\Desktop\\Kursova\\HRManagement.PL\\HRManagement.PL.csproj",
+      "packagesPath": "C:\\Users\\Slava\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Slava\\Desktop\\Kursova\\HRManagement.PL\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\Slava\\AppData\\Roaming\\NuGet\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "projectReferences": {
+            "C:\\Users\\Slava\\Desktop\\Kursova\\HRManagement.BLL\\HRManagement.BLL.csproj": {
+              "projectPath": "C:\\Users\\Slava\\Desktop\\Kursova\\HRManagement.BLL\\HRManagement.BLL.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.300"
+    },
+    "frameworks": {
+      "net9.0": {
+        "targetAlias": "net9.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.307/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

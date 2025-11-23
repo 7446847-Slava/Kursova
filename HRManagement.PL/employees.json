@@ -1,0 +1,141 @@
+[
+  {
+    "Id": 1,
+    "FirstName": "Oleg",
+    "LastName": "Popov",
+    "AccountNumber": "123123",
+    "Salary": 40000,
+    "Department": {
+      "Id": 1,
+      "Name": "It"
+    },
+    "Position": {
+      "Id": 1,
+      "Name": "Programmer",
+      "BaseSalary": 40000,
+      "MonthlyWorkingHours": 129
+    },
+    "WorkExperienceYears": 4,
+    "Projects": [
+      {
+        "Id": 1,
+        "Name": "Website development",
+        "Budget": 120000
+      }
+    ]
+  },
+  {
+    "Id": 2,
+    "FirstName": "Ivan",
+    "LastName": "Zaharchenko",
+    "AccountNumber": "888111",
+    "Salary": 45000,
+    "Department": {
+      "Id": 1,
+      "Name": "It"
+    },
+    "Position": {
+      "Id": 1,
+      "Name": "Programmer",
+      "BaseSalary": 40000,
+      "MonthlyWorkingHours": 129
+    },
+    "WorkExperienceYears": 6,
+    "Projects": []
+  },
+  {
+    "Id": 3,
+    "FirstName": "Olga",
+    "LastName": "Yuma",
+    "AccountNumber": "123555",
+    "Salary": 33000,
+    "Department": {
+      "Id": 2,
+      "Name": "Management"
+    },
+    "Position": {
+      "Id": 2,
+      "Name": "Manager",
+      "BaseSalary": 33000,
+      "MonthlyWorkingHours": 120
+    },
+    "WorkExperienceYears": 4,
+    "Projects": []
+  },
+  {
+    "Id": 4,
+    "FirstName": "Boghdan",
+    "LastName": "Ananew",
+    "AccountNumber": "123445",
+    "Salary": 35000,
+    "Department": {
+      "Id": 2,
+      "Name": "Management"
+    },
+    "Position": {
+      "Id": 2,
+      "Name": "Manager",
+      "BaseSalary": 33000,
+      "MonthlyWorkingHours": 120
+    },
+    "WorkExperienceYears": 6,
+    "Projects": []
+  },
+  {
+    "Id": 5,
+    "FirstName": "1",
+    "LastName": "1",
+    "AccountNumber": "1",
+    "Salary": 1,
+    "Department": {
+      "Id": 1,
+      "Name": "It"
+    },
+    "Position": {
+      "Id": 1,
+      "Name": "Programmer",
+      "BaseSalary": 40000,
+      "MonthlyWorkingHours": 129
+    },
+    "WorkExperienceYears": 1,
+    "Projects": []
+  },
+  {
+    "Id": 6,
+    "FirstName": "Vlad",
+    "LastName": "Popov",
+    "AccountNumber": "123123123",
+    "Salary": 45000,
+    "Department": {
+      "Id": 1,
+      "Name": "It"
+    },
+    "Position": {
+      "Id": 1,
+      "Name": "Programmer",
+      "BaseSalary": 40000,
+      "MonthlyWorkingHours": 129
+    },
+    "WorkExperienceYears": 5,
+    "Projects": []
+  },
+  {
+    "Id": 7,
+    "FirstName": "2",
+    "LastName": "3",
+    "AccountNumber": "000",
+    "Salary": 0,
+    "Department": {
+      "Id": 2,
+      "Name": "Management"
+    },
+    "Position": {
+      "Id": 2,
+      "Name": "Manager",
+      "BaseSalary": 33000,
+      "MonthlyWorkingHours": 120
+    },
+    "WorkExperienceYears": 0,
+    "Projects": []
+  }
+]

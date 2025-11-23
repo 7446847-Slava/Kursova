@@ -1,0 +1,15 @@
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\bin\Debug\net9.0\HRManagement.BLL.deps.json
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\bin\Debug\net9.0\HRManagement.BLL.dll
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\bin\Debug\net9.0\HRManagement.BLL.pdb
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\bin\Debug\net9.0\HRManagement.DAL.dll
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\bin\Debug\net9.0\HRManagement.DAL.pdb
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManagement.BLL.csproj.AssemblyReference.cache
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManagement.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManagement.BLL.AssemblyInfoInputs.cache
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManagement.BLL.AssemblyInfo.cs
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManagement.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManage.9FDC1DDA.Up2Date
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManagement.BLL.dll
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\refint\HRManagement.BLL.dll
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\HRManagement.BLL.pdb
+C:\Users\Slava\Desktop\Kursova\HRManagement.BLL\obj\Debug\net9.0\ref\HRManagement.BLL.dll

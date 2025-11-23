@@ -1,0 +1,11 @@
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\bin\Debug\net9.0\HRManagement.DAL.deps.json
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\bin\Debug\net9.0\HRManagement.DAL.dll
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\bin\Debug\net9.0\HRManagement.DAL.pdb
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\HRManagement.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\HRManagement.DAL.AssemblyInfoInputs.cache
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\HRManagement.DAL.AssemblyInfo.cs
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\HRManagement.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\HRManagement.DAL.dll
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\refint\HRManagement.DAL.dll
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\HRManagement.DAL.pdb
+C:\Users\Slava\Desktop\Kursova\HRManagement.DAL\obj\Debug\net9.0\ref\HRManagement.DAL.dll

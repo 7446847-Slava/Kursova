@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "Name": "Programmer",
+    "BaseSalary": 40000,
+    "MonthlyWorkingHours": 129
+  },
+  {
+    "Id": 2,
+    "Name": "Manager",
+    "BaseSalary": 33000,
+    "MonthlyWorkingHours": 120
+  }
+]
